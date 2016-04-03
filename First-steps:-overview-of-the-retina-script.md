@@ -1,4 +1,4 @@
-# The retina script
+# The retina script: our first retina model
 
 This section presents a general example of the retina script. The aim is to show the main features of the syntax used to configure the retina script. The retina model implemented in this script processes an input sequence of images based on a general retina architecture that includes all neuron types. Temporal evolution and spatial arrangement of some neurons' membrane potentials are recorded by multimeters and displayed during and after simulation. 
 
