@@ -16,9 +16,9 @@ or a different retina script located in the directory Retina_scripts:
 
 `./COREM example_1.py`
 
-## Extension module of NEST
+# Extension module of NEST
 
-### Prerequisites
+## Prerequisites
 
 Loading an extension module fails when NEST 2.8.0 is built with gcc 4.7.2 under Linux (later NEST releases have not been tested yet). Defining a linkage for time constants in c file fixes the problem. In `nestkernel/nest_time.cpp`, add the following lines (marked by +):
 
@@ -42,7 +42,7 @@ We also need to define the environment variable `NEST_INSTALL_DIR` with the path
 
 `export NEST_INSTALL_DIR=/home/pablo/nest/`
 
-### Build an install the module
+## Build an install the module
 
 To build COREM as an extension module of NEST, first change to `NEST_Module/COREM_Module` and prepare by typing:
 
