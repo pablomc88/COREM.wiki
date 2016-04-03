@@ -61,6 +61,6 @@ Execute the 3 commands:
 
 `make install`
 
-The module will then be installed to `$NEST_INSTALL_DIR`. Set your `LD_LIBRARY_PATH`  to include `$NEST_INSTALL_DIR/lib/nest`. Start NEST in PyNest and load the module by typing:
+The module will then be installed to `$NEST_INSTALL_DIR`. Set your `LD_LIBRARY_PATH`  to include `$NEST_INSTALL_DIR/lib/nest`. Start NEST in Python and load the module by typing:
 
 `nest.Install("COREM")`
