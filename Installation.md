@@ -17,7 +17,7 @@ or a different retina script located in the directory Retina_scripts:
 
 `./COREM example_1.py`
 
-## Extension module in NEST
+## Extension module of NEST
 
 ### Prerequisites
 
