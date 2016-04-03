@@ -1,6 +1,6 @@
 # First steps: overview of the retina script
 
-This section presents a general example of the retina script. The aim is to show an overview of the syntax used to configure the retina script. The retina model implemented in this script processes an input sequence of images based on a general retina architecture that includes all neuron types. Temporal evolution and spatial arrangement of some neurons' membrane potentials are recorded by multimeters and displayed during and after simulation. 
+This section presents a general example of the retina script. The aim is to show the main features of the syntax used to configure the retina script. The retina model implemented in this script processes an input sequence of images based on a general retina architecture that includes all neuron types. Temporal evolution and spatial arrangement of some neurons' membrane potentials are recorded by multimeters and displayed during and after simulation. 
 
 We will use the retina script `example_1.py` in `Retina_scripts`. Note that the retina scripts are not python code, they can take any filename extension. We chose a python extension for improving their visualization in a syntax highlighted code editor. 
 
