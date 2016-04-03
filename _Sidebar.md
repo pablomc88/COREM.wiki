@@ -15,7 +15,7 @@
  * [Short-Term synaptic Plasticity (STP)](https://github.com/pablomc88/COREM/wiki/Short-term-synaptic-plasticity-(STP))
 * [Data analysis: multimeters](https://github.com/pablomc88/COREM/wiki/Data-analysis:-multimeters)
  * [Spatial multimeter](https://github.com/pablomc88/COREM/wiki/Spatial-multimeter)
- * [Temporal multimeter](https://github.com/pablomc88/COREM/wiki/Temporal-linear-filter)
+ * [Temporal multimeter](https://github.com/pablomc88/COREM/wiki/Temporal-multimeter)
  * [Linear Nonlinear (LN) analysis](https://github.com/pablomc88/COREM/wiki/Linear-Nonlinear-(LN)-analysis)
 * [Retina models fitted to electrophysiological recordings](https://github.com/pablomc88/COREM/wiki/Retina-models-fitted-to-electrophysiological-recordings)
  * [Adaptation to the mean light intensity](https://github.com/pablomc88/COREM/wiki/Adaptation-to-the-mean-light-intensity)
