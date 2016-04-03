@@ -1,15 +1,15 @@
 # Introduction to this Wiki
 
-This wiki provides an overview of COREM software.
+
 
 ## Directory structure of COREM
 
-* **Build**: 
-* **CImg-1.6.0_rolling141127**:
-* **input_sequences**:
-* **NEST_Module**:
-* **NEST_scripts**:
-* **results**:
-* **Retina_scripts**:
-* **src**: 
-* **Makefile**: 
+* **Makefile**: it defines directives for code compilation and creating the executable
+* **Build**: compiled objects files are saved to this folder
+* **CImg-1.6.0_rolling141127**: the CImg Library package (doesn't need to be compiled)
+* **input_sequences**: some example image sequences to be loaded by the retina script
+* **NEST_Module**: source code and (proposed) build folder of the extension module in NEST
+* **NEST_scripts**: a set of python scripts to test the extension module  
+* **results**: files with simulation results
+* **Retina_scripts**: scripts that define the retina models 
+* **src**: source code
