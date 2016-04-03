@@ -1,5 +1,3 @@
-# Installation
-
 COREM compiles under Linux with gcc (last tested version: 4.6.3). It makes use of some external and standard libraries in C++:
 * CImg, an image processing toolbox (included in the software package)
 * The X11 client-side library (used by CImg)
