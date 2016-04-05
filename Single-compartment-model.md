@@ -16,7 +16,7 @@ Generic single-compartment model of the membrane potential (updated by Euler's m
 C_m dV(t)/dt = sum{I_i(t)} + sum{g_j(t) (E_j - V(t))}
 `
 
-where `C_m` is the membrane capacitance, `I_i(t)` represent external currents (e.g., electrode currents or linear synaptic inputs), `g_j(t)` are conductances of ionic channels and `E_j` their reversal potentials. Conductances of ionic channels are not modeled as Hodgkin–Huxley channels since our goal is to provide models as generic as possible. These channels can be configured in COREM through combination of linear filters and static non-linearities that approximate their time- and voltage-dependent ionic processes.
+where `C_m` is the membrane capacitance, `I_i(t)` represent external currents (e.g., electrode currents or linear synaptic inputs), `g_j(t)` are conductances of ionic channels and `E_j` their reversal potentials. Ionic channels are not modeled as Hodgkin–Huxley channels since our goal is to provide models as generic as possible. These channels can be configured in COREM through combination of linear filters and static non-linearities that approximate their time- and voltage-dependent ionic processes.
 
 * Example:
 
