@@ -11,8 +11,7 @@ retina.Create('GaussFilter','module_ID'{'sigma','psigma','spaceVariantSigma','ps
 Space-variant Gaussian filter. If the filter is configured with space-variant constants the density function used to simulate retinal cell density is as follows:
 
 `
-if(r < R0): density = 1
-if(r >= R0): density = 1/(1 + K * (r-R0))
+if(r < R0): density = 1, if(r >= R0): density = 1/(1 + K * (r-R0))
 `
 
 with `r` the radius, `R0` the foveal radius and `K` the density constant that determines the decay rate. The kernel size of the Gaussian filter is modified along the retina inversely proportional to cell density. The consequence, from the point of view of retina processing, is a higher factor of signal averaging in the retina surround (see Fig 4).
