@@ -10,7 +10,9 @@ The simplest startup is to compile COREM as a stand-alone application. In a term
 
 `(sudo) make install`
 
-Notes: `make install` could require `sudo`. The executable is copied in `/usr/local/bin/`. The simulator can be executed now using the example retina script in `Retina_scripts`:
+Notes: `make install` could require `sudo`. The executable is copied in `/usr/local/bin/`. 
+
+The simulator can be executed now using the example retina script in `Retina_scripts`:
 
 `corem Retina_scripts/contrast.py`
 
