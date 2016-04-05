@@ -22,5 +22,6 @@ with `r` the radius, `R0` the foveal radius and `K` the density constant that de
 ```python
 retina.Create('GaussFilter','Gauss_horizontal',{'sigma','0.3','spaceVariantSigma','True','K','0.2','R0','5.0'})
 ``` 
+<center><img src="https://github.com/pablomc88/COREM.github.io/blob/master/img/Gauss.png" alt="Gaussian filtering" height="319" width="577"></center>
 
-https://github.com/pablomc88/COREM.github.io/blob/master/img/Gauss.png
+_Fig 4: An example of the resulting spatial profile in horizontal cells when the Gaussian filter is configured with space-variant constants. The green lines have been manually added to highlight the higher factor of signal averaging in the retina surround_
