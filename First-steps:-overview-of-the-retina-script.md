@@ -27,7 +27,7 @@ The next lines of code define the type of visual input. We use a sequence of 12 
 ### Visual input ###
 
 # Folder that contains the input sequence
-retina.Input('sequence',{'input_sequences/Weberlaw/0_255/'})
+retina.Input('sequence',{'/home/pablo/COREM/input_sequences/Weberlaw/0_255/'})
 ```
 
 We then create the set of computational retinal microcircuits used by our retina model. The syntax used is: 
