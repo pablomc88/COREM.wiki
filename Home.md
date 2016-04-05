@@ -21,5 +21,4 @@ We chose a simple Makefile project for code compilation. Object files and the ex
 * **NEST_Module**: source code and (proposed) build folder of the interface module in NEST
 * **NEST_scripts**: a set of python scripts to test this module  
 * **Retina_scripts**: scripts that define the retina models
-* **results**: files with simulation results
  
