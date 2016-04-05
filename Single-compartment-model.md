@@ -10,10 +10,16 @@ retina.Create('SingleCompartment','module_ID','number_current_ports','pnumber_cu
  * `pCm`: membrane capacitance
  * `pE`: reversal potential for all channels
 
-Generic single-compartment model of the membrane potential, updated by Euler's method:
+Generic single-compartment model of the membrane potential (updated by Euler's method):
 
 `
 C_m dV(t)/dt = sum{I_i(t)} + sum{g_j(t) (E_j - V(t))}
 `
 
-where `C_m` is the membrane capacitance, `I_i(t)` represent external currents (e.g., electrode currents or linear synaptic inputs), `g_j(t)` are conductances of ionic channels and `E_j` their reversal potentials.
+where `C_m` is the membrane capacitance, `I_i(t)` represent external currents (e.g., electrode currents or linear synaptic inputs), `g_j(t)` are conductances of ionic channels and `E_j` their reversal potentials. Conductances of ionic channels are not modeled as Hodgkin–Huxley channels since our goal is to provide models as generic as possible. These channels can be configured in COREM through combination of linear filters and static non-linearities that approximate their time- and voltage-dependent ionic processes.
+
+* Example:
+
+```python
+retina.Create('LinearFilter','tmp_horizontal',{'type','Gamma','tau','20.0','n','1.0'})
+```
