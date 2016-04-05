@@ -25,4 +25,5 @@ retina.Input('fixationalMovGrating',{'sizeX','200','sizeY','200','circle_radius'
 ```
 
 ![Jittering grating](https://github.com/pablomc88/COREM.github.io/blob/master/img/gratings.png)
+
 Fig 3: Parameters `ptype1` and `ptype2` define the relative jittering between the center and the surround (global motion = 1, differential motion = 0)
