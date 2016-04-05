@@ -12,11 +12,9 @@ The simplest startup is to compile COREM as a stand-alone application. In a term
 
 Notes: `make install` could require `sudo` if the folder where the executable is copied (`/usr/local/bin/`) has administrator privileges. 
 
-The simulator can be executed now using the example retina script in `Retina_scripts`:
+The simulator can be executed now using a example retina script in `Retina_scripts`:
 
-`corem Retina_scripts/example_1.py`
-
-(popup windows `Horizontal cells` and `Ganglion cells` must be closed manually to continue simulation, as explained in [First steps:overview of the retina script](https://github.com/pablomc88/COREM/wiki/First-steps:-overview-of-the-retina-script))
+`corem Retina_scripts/contrast.py`
 
 # Extension module of NEST
 
