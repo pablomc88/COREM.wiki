@@ -8,13 +8,13 @@ The simplest startup is to compile COREM as a stand-alone application. In a term
 
 `make`
 
-`(sudo) make install`
+`make install`
 
-Notes: `make install` could require `sudo`. The executable is copied in `/usr/local/bin/`. 
+Notes: `make install` could require `sudo` if the folder where the executable is copied (`/usr/local/bin/`) has administrator privileges. 
 
 The simulator can be executed now using the example retina script in `Retina_scripts`:
 
-`corem Retina_scripts/contrast.py`
+`corem Retina_scripts/example_1.py`
 
 # Extension module of NEST
 
