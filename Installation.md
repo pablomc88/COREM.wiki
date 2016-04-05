@@ -16,7 +16,7 @@ The simulator can be executed now using the example retina script in `Retina_scr
 
 `corem Retina_scripts/example_1.py`
 
-(popup windows `Horizontal cell` and 'Ganglion cell' must be closed manually to continue simulation, as explained in []())
+(popup windows `Horizontal cell` and 'Ganglion cell' must be closed manually to continue simulation, as explained in [First steps:overview of the retina script](https://github.com/pablomc88/COREM/wiki/First-steps:-overview-of-the-retina-script))
 
 # Extension module of NEST
 
