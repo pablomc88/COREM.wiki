@@ -37,7 +37,13 @@ y(x) = max/(1 + exp(-slope*x + offset))
 and the symmetric sigmoid function:
 
 `
-y(x) = sign(x) * max/(1 + exp(-slope*abs(x) + offset))
+y(x) = sign(x)*max/(1 + exp(-slope*abs(x) + offset))
 `
 
 The `CustomNonLinearity` implements a piecewise function in which terms `start` and `stop` delimit its intervals.
+
+* Example:
+
+```python
+retina.Create('StaticNonLinearity','SNL_horizontal',{'slope','1.0','offset','0.0','exponent','1.0'})
+```
