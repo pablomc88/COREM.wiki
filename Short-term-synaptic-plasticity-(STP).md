@@ -6,9 +6,29 @@ retina.Create('ShortTermPlasticity','module_ID','slope','pslope','offset','poffs
  * `pslope`: multiplicative parameter (same as in the static non-linearity)
  * `poffset`: additive parameter (same as in the static non-linearity)
  * `pexponent`: exponential parameter (same as in the static non-linearity)
- * `pkf,pkd,pVInf,ptau`: parameters of the STP
+ * `pkf,pkd,ptau`: parameters of the STP (see explanation below)
 
-Short-term plasticity synapse (description of the implemented equations can be found in the associated publication of this software).
+Short-term plasticity synapse. Assuming the input function is normalized to have zero mean, the offset `S(t)` is continuously augmented an amount proportional to the variance of the input:
+
+`
+S(t) = S(t) + k_{f}*(k_{s}(t)*abs(input(t)) - S(t))
+`
+
+where `k_{f}` is a parameter that specifies the fast adaptation rate and `k_{s}(t)*abs(input(t))`, with `k_{s}(t)` the slow adaptation term (explained below), limits the maximum value the offset can reach. The term `abs(input(t))` provides a rectified measure of the input synaptic activity.
+
+Slow system transitions during prolonged periods of low and high contrast are governed then by the following equation:
+
+`
+k_{s}(t + Delta) = k_{infty}(t) + (k_{s}(t) - k_{infty}(t))*exp(-Delta/tau_{s})
+`
+
+where `tau_{s}` is the temporal constant of the slow adaptation mechanism and `k_{infty}(t)` is inversely modulated by the input activity of the cell:
+
+`
+k_{infty}(t) = k_d/(abs(input(t)))
+`
+
+`k_d` is the plasticity factor.
 
 * Example:
 
