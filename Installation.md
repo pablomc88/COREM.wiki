@@ -4,11 +4,11 @@ COREM compiles under Linux with gcc (last tested version: 4.6.3). It makes use o
 * The X11 client-side library (used by CImg)
 * OpenMP (to speed up processing of the space-variant Gaussian filter)
 
-The simplest startup is to compile COREM as a stand-alone application. In a terminal change the directory to the folder where COREM has been unzipped and enter the following commands:
+The simplest startup is to compile COREM as a stand-alone application. In a terminal change the directory to the folder where COREM has been unzipped and enter the following commands (`make install` could require `sudo`):
 
 `make`
 
-`make install`
+`(sudo) make install`
 
 The simulator can be executed now using the example retina script in `Retina_scripts`:
 
