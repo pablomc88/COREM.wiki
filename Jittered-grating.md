@@ -24,6 +24,6 @@ Create a jittering grating to reproduce retinal adaptation to object motion as d
 retina.Input('fixationalMovGrating',{'sizeX','200','sizeY','200','circle_radius','40','jitter_period','15.0','spatial_period','40','step_size','5.0','Lum','100.0','Contr','0.5','orientation','0.0','red_weight','1.0','green_weight','1.0','blue_weight','1.0','type1','0','type2','1','switch','500'})
 ```
 
-<center><img src="https://github.com/pablomc88/COREM.github.io/blob/master/img/gratings.png" alt="Jittering grating" height="319" width="577"></center>
+<center><img src="https://github.com/pablomc88/COREM.github.ugr/blob/master/img/gratings.png" alt="Jittering grating" height="319" width="577"></center>
 
 Fig 3: _Parameters `ptype1` and `ptype2` define the relative jittering between the center and the surround (global motion = 1, differential motion = 0)_
