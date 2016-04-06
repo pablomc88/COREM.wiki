@@ -241,3 +241,7 @@ plt.plot(x1,y8,'o')
 
 plt.show()
 ```
+
+<center><img src="https://github.com/pablomc88/COREM.github.ugr/blob/master/img/LN_example.png" alt="Gaussian filtering" height="200" width="500"></center>
+
+_Fig 6: Simulation results for the model of adaptation to the mean light intensity (color solid lines) and electrophysiological recordings (color markers) obtained from horizontal cells of the macaque retina. Input stimuli are spatially uniform white pulses of 10, 100, and 160 ms at a fixed Weber contrast of 8 and background illuminances of 1, 10 and 100 trolands. All pulses start at 0 ms._
