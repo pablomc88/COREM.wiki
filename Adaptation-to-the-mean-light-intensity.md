@@ -1,4 +1,8 @@
-To do
+To run a template retina model with different parameters values we will use Python. Python will be also useful for plotting the simulation results. The code described here can be found in the file `python_mean_light.py`. This file is executed in the directory `Retina_scripts` as a python script:
+
+`python python_mean_light.py`
+
+First we have to change the root path to the folder of COREM.
 
 ```python
 import matplotlib.pyplot as plt
@@ -7,11 +11,15 @@ import sys
 import os
 
 ### root path ###
-root = "/home/pablo/Desktop/COREM_local/"
+root = "/home/pablo/COREM/"
 
 ### folder for retina scripts ###
 os.system("mkdir "+root+"Retina_scripts/scripts")
+```
 
+The array `best_parameters` contains the best parameter values obtained in the optimization. 
+
+```python
 ### Best set of parameters ###
 # Parameter 1: tau_photo (ms)
 # Parameter 2: n_photo
@@ -38,7 +46,11 @@ os.system("mkdir "+root+"Retina_scripts/scripts")
 
 best_parameters = [ 20.0, 2.0,    100.0, 5.0, 2.0,      100.0, 10.0,3.0,       55.0,  1.0,
 230.0, 4.0,20.0,      0.35, 0.0,     100.0, -2.0,-0.07,       0.15, -1.0,     -0.1, 0.0]
+```
 
+We also need the data points to compare our fitting results.
+
+```python
 ### Data to fit ###
 # X Data
 x0 = [0.0, 12.5, 25.0, 37.5, 50.0,56.25, 62.5,68.75, 75.0,81.25, 87.5,93.75, 100.0, 106.25, 112.5,118.75, 125.0,131.25, 137.5,143.75, 150.0, 162.5, 175.0, 187.5, 200.0, 212.5, 225.0, 237.5, 250.0, 262.5, 275.0, 287.5, 300.0]
@@ -68,8 +80,11 @@ y6 = [0.0,0.0 ,0.0 ,0.0,-0.1 ,-0.25 ,-0.2 ,-0.16 ,-0.12, -0.1,-0.1 ,-0.08,-0.05,
 y7 = [0.0,0.0 ,0.0 ,0.0,-0.1 ,-0.3 ,-0.6 ,-0.6 ,-0.85, -1.0, -1.1,-1.15,-1.2,-1.0 ,-0.75,-0.55,-0.4 ,-0.3 ,-0.2 ,-0.05 ,-0.05 ,-0.05 ,-0.02 ,0.0 , 0.0]
 # 160 ms
 y8 = [0.0,0.0 ,0.0 ,0.0, -0.1,-0.3 ,-0.6 ,-0.75 ,-0.85,-1.1 ,-1.2 ,-1.2,-1.25,-1.25 ,-1.25,-1.2,-1.2 ,-1.1 ,-0.85 ,-0.7 ,-0.55 ,-0.35 ,-0.25 ,-0.15 ,-0.1 ]
+```
 
+The function `generateScript` write to a file the retina script with the parameters passed in the arguments.
 
+```python
 ### Function to generate scripts ###
 def generateScript(individual,simParam,ID,root):
 
@@ -137,8 +152,11 @@ def generateScript(individual,simParam,ID,root):
     )
 
     text_file.close()
+```
 
+We can use the previous function to create a different retina script for each stimulus setup. Then we simulate them by calling COREM through a system call.
 
+```python
 ### call the retina model in COREM ###
 def retina_luminance(individual,ID,sel):
 
@@ -188,8 +206,11 @@ def retina_luminance(individual,ID,sel):
         vector_to_return = numpy.zeros(301)
 
     return vector_to_return
+```
 
+Finally, `Matplotlib` library is used to plot results.
 
+```python
 ### Plotting ###
 
 fig1 = plt.figure()
@@ -242,6 +263,8 @@ plt.plot(x1,y8,'o')
 plt.show()
 ```
 
-<center><img src="https://github.com/pablomc88/COREM.github.ugr/blob/master/img/LN_example.png" alt="Gaussian filtering" height="200" width="500"></center>
+<center><img src="https://github.com/pablomc88/COREM.github.ugr/blob/master/img/luminance_100td.png" alt="Gaussian filtering" height="170" width="250"></center>
+<center><img src="https://github.com/pablomc88/COREM.github.ugr/blob/master/img/luminance_10td.png" alt="Gaussian filtering" height="170" width="250"></center>
+<center><img src="https://github.com/pablomc88/COREM.github.ugr/blob/master/img/luminance_1td.png" alt="Gaussian filtering" height="170" width="250"></center>
 
 _Fig 6: Simulation results for the model of adaptation to the mean light intensity (color solid lines) and electrophysiological recordings (color markers) obtained from horizontal cells of the macaque retina. Input stimuli are spatially uniform white pulses of 10, 100, and 160 ms at a fixed Weber contrast of 8 and background illuminances of 1, 10 and 100 trolands. All pulses start at 0 ms._
