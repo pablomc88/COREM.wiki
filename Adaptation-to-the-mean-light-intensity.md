@@ -2,7 +2,7 @@ To run a template retina model with different parameters values we will use Pyth
 
 `python python_mean_light.py`
 
-First we have to change the root path to the folder of COREM.
+First we have to change the root path to the folder where we unzipped COREM.
 
 ```python
 import matplotlib.pyplot as plt
