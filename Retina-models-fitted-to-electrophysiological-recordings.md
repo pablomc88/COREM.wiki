@@ -1,2 +1,2 @@
-In this section we describe the implementation of the different retina models that were fitted to electrophysiological recordings. We will also learn how to use Python to execute COREM and to conduct simulations of a retina script with different stimulus parameters.
+In this section we describe the implementation of the different retina models that were fitted to electrophysiological recordings. We will also learn how to use Python to execute COREM and to conduct simulations of a retina script with different stimulus parameters. This can be used to pass different parameters to COREM, for example by an optimization algorithm that needs to evaluate the retina model with different parameters.
 
