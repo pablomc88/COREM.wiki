@@ -18,6 +18,6 @@ retina.multimeter('Linear-Nonlinear','title','module_ID',{'x','px','y','py','seg
 retina.Create('ShortTermPlasticity','SNL_ganglion','slope','1.0','offset','-87.0','exponent','1.0','kf','0.1','kd','2.14','VInf','9.0','tau','12000'})
 ```
 
-<center><img src="https://github.com/pablomc88/COREM.github.ugr/blob/master/img/LN_example.png" alt="Gaussian filtering" height="798" width="288"></center>
+<center><img src="https://github.com/pablomc88/COREM.github.ugr/blob/master/img/LN_example.png" alt="Gaussian filtering" height="288" width="798"></center>
 
 _Fig 5: LN analysis (Linear Filter and Static Nonlinearity) of the retina model `contrast.py`_
