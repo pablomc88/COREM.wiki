@@ -23,10 +23,10 @@ The array `best_parameters` contains the best parameter values obtained in the o
 ### Best set of parameters ###
 # Parameter 1: tau_photo (ms)
 # Parameter 2: n_photo
-# Parameter 3: C_calcium (nF/cm^2)
+# Parameter 3: C_calcium (x100^(-2) uF/cm^2)
 # Parameter 4: tau_calcium (ms)
 # Parameter 5: n_calcium
-# Parameter 6: C_inner (nF/cm^2)
+# Parameter 6: C_inner (x100^(-2) uF/cm^2)
 # Parameter 7: tau_inner (ms)
 # Parameter 8: n_inner
 # Parameter 9: tau_horizontal (ms)
