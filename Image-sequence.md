@@ -11,4 +11,4 @@ In the case the former one, it reads in alphabetical order all images in directo
 retina.NRepetitions('100')
 ```
 
- 
+Tools:
