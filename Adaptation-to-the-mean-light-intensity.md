@@ -1,8 +1,8 @@
 The visual system routinely copes with the problem of processing the high dynamic range of light intensities in natural environments by regulating sensitivity to light at early stages of visual processing. This dynamic range is obtained mainly by gain control mechanisms that adjust the cell’s dynamics to the steady illumination level. Although post-receptor adaptation has been also reported, the outer retina is suggested to be the major locus for adaptation to the mean light intensity. We simplified and adapted the molecular model of cones and horizontal cells proposed by van Hateren [1] to fit electrophysiological data obtained from horizontal cells of the macaque retina.
 
-**
+__
 [1] van Hateren, H. (2005). A cellular and molecular model of response kinetics and adaptation in primate cones and horizontal cells. Journal of vision, 5(4), 5-5.
-**
+__
 
 To run a template retina model with different parameters values we will use Python. Python will be also useful for plotting the simulation results. The code described here can be found in the file `python_mean_light.py`. This file is executed in the directory `Retina_scripts` as a python script:
 
