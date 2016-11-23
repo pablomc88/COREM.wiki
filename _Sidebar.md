@@ -20,4 +20,5 @@
 * [Retina models fitted to electrophysiological recordings](https://github.com/pablomc88/COREM/wiki/Retina-models-fitted-to-electrophysiological-recordings)
  * [Adaptation to the mean light intensity](https://github.com/pablomc88/COREM/wiki/Adaptation-to-the-mean-light-intensity)
  * [Fast and slow temporal contrast adaptation](https://github.com/pablomc88/COREM/wiki/Fast-and-slow-temporal-contrast-adaptation)
+* [Retina models of other authors](https://github.com/pablomc88/COREM/wiki/Retina-models-of-other-authors)
  * [Cat X pathway](https://github.com/pablomc88/COREM/wiki/Cat-X-pathway)
