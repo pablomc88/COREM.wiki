@@ -1,1 +1,1 @@
-In this section we have implemented retina models of other authors according to the 
+In this section we have implemented a set of retina models of other authors by using the computational retinal microcircuits of COREM. Whenever possible, parameters of these models have been tuned according to the values given in their respective publications. 
