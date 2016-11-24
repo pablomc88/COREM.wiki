@@ -1,6 +1,6 @@
 # Introduction
 
-The objectives of this tutorial are to get familiar with the different simulation tools that can be configured in COREM. In this tutorial we will see:
+The objective of this tutorial is to get familiar with the different simulation tools that can be configured in COREM. In this tutorial we will see:
 
 * how to compile COREM and its interface module in NEST
 * a first example retina script that describes a whole retina model
