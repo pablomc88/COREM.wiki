@@ -199,10 +199,10 @@ def retina_luminance(individual,ID,sel):
         cnt = True
 
     if(cnt==False):
-        # V - V_dark
-        Vdark = tmp[499]
+        # Amplitude: V - V_0
+        V_0 = tmp[499]
         for i in range(0,len(tmp)):
-                tmp[i] = tmp[i] - Vdark
+                tmp[i] = tmp[i] - V_0
 
 
         vector_to_return = tmp[499:800]
