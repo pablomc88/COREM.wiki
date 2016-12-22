@@ -12,8 +12,6 @@ The simulator can be executed now using a example retina script in `Retina_scrip
 
 `./corem Retina_scripts/contrast.py`
 
-Users can get command-line syntax help through the -h parameter, and they can activate the verbose mode through the -v parameter.
-
 # Extension module of NEST
 
 ## Prerequisites
