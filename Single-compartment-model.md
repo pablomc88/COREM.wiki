@@ -21,5 +21,5 @@ where `C_m` is the membrane capacitance, `I_i(t)` represent external currents (e
 * Example:
 
 ```python
-retina.Create('LinearFilter','tmp_horizontal',{'type','Gamma','tau','20.0','n','1.0'})
+retina.Create('SingleCompartment','bipolar',{'number_current_ports','1.0','number_conductance_ports','1.0','Rm','1.0','tau','10.0','Cm','1200.0','E','0.0'})
 ```
