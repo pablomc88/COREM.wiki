@@ -3,7 +3,7 @@ COREM compiles under Linux with gcc (last tested version: 4.6.3). It makes use o
 * CImg, an image processing toolbox (included in the software package)
 * The X11 client-side library (in Ubuntu, type _sudo apt-get install libx11-dev_)
 * PNG library (in Ubuntu, type _sudo apt-get install libpng-dev_)
-* (optional) OpenMP (to speed up processing of the space-variant Gaussian filter)
+* OpenMP (to speed up processing of the space-variant Gaussian filter)
 
 The simplest startup is to compile COREM as a stand-alone application. In a terminal change the directory to the folder where COREM has been unzipped and enter the following command:
 
