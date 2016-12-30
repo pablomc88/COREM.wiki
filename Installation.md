@@ -13,7 +13,7 @@ The simplest startup is to compile COREM as a stand-alone application. In a term
 
 `make`
 
-The simulator can be executed now using a example retina script in `Retina_scripts`:
+The simulator can be executed now using an example retina script in `Retina_scripts`:
 
 `./corem Retina_scripts/contrast.py`
 
