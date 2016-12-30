@@ -2,9 +2,9 @@ The visual system routinely copes with the problem of processing the high dynami
 
 **[1] van Hateren, H. (2005). A cellular and molecular model of response kinetics and adaptation in primate cones and horizontal cells. Journal of vision, 5(4), 5-5.**
 
-To run a template retina model with different parameters values we will use Python. Python will be also useful for plotting the simulation results. The code described here can be found in the file `python_mean_light.py`. This file is executed in the directory `Retina_scripts` as a python script:
+To run a template retina model with different parameters values we will use Python. Python will be also useful for plotting the simulation results. The code described here can be found in the file `python_mean_light.py`. This file is executed as a python script:
 
-`python python_mean_light.py`
+`python Retina_scripts/python_mean_light.py`
 
 First we have to change the root path to the folder where we unzipped COREM.
 
@@ -186,14 +186,14 @@ def retina_luminance(individual,ID,sel):
 
 
     # run simulation
-    call = "corem scripts/retina"+str(ID)+".py "
+    call = "./corem Retina_scripts/scripts/retina"+str(ID)+".py "
     os.system(call)
 
     # return simulated values
     cnt = True
 
     try:
-        tmp = numpy.float64(numpy.loadtxt(root+'Retina_scripts/results/output'))
+        tmp = numpy.float64(numpy.loadtxt(root+'results/output'))
         cnt = False
     except IOError:
         cnt = True
