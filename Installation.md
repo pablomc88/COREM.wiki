@@ -3,6 +3,7 @@
 COREM has been tested:
 * in Ubuntu 16.04.1, compiled with gcc 5.4
 * in Ubuntu 14.04.5, compiled with gcc 4.8
+* in Fedora 25, compiled with gcc 6.3
 
 It makes use of some external and standard libraries in C++:
 * CImg, an image processing toolbox (included in the software package)
