@@ -6,7 +6,7 @@ COREM has been tested:
 
 It makes use of some external and standard libraries in C++:
 * CImg, an image processing toolbox (included in the software package)
-* The X11 client-side library (in Ubuntu, type _sudo apt-get install libx11-dev_)
+* The X11 client-side library (in Ubuntu, type _sudo apt-get install libx11-dev_; in Fedora type _sudo yum install xorg-x11-apps_)
 * PNG library (in Ubuntu, type _sudo apt-get install libpng-dev_)
 * OpenMP (to speed up processing of the space-variant Gaussian filter)
 
