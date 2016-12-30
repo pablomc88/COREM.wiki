@@ -10,7 +10,7 @@ It makes use of some external and standard libraries in C++:
 * PNG library (in Ubuntu, type _sudo apt-get install libpng-dev_)
 * OpenMP (to speed up processing of the space-variant Gaussian filter)
 
-The simplest startup is to compile COREM as a stand-alone application. In a terminal change the directory to the folder where COREM has been unzipped, go to /COREM (where makefile is) and enter the following command:
+The simplest startup is to compile COREM as a stand-alone application. In a terminal change the directory to the folder where COREM has been unzipped, go to /COREM (where makefile is located) and enter the following command:
 
 `make`
 
