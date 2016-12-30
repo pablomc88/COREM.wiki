@@ -1,5 +1,9 @@
 # Stand-alone application
-COREM compiles under Linux with gcc (last tested version: 4.6.3). It makes use of some external and standard libraries in C++:
+
+COREM has been tested:
+* in Ubuntu 16.04.1 with gcc 5.4
+
+It makes use of some external and standard libraries in C++:
 * CImg, an image processing toolbox (included in the software package)
 * The X11 client-side library (in Ubuntu, type _sudo apt-get install libx11-dev_)
 * PNG library (in Ubuntu, type _sudo apt-get install libpng-dev_)
