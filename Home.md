@@ -7,7 +7,7 @@ The objective of this tutorial is to get familiar with the different simulation 
 * the different types of visual stimuli that can feed a retina model
 * how to create and connect the different computational retina microcircuits
 * the use of multimeters to analyze simulation results
-* a set of retina models fitted to electrophysiological data 
+* a set of retina models implemented in COREM 
 
 ## Directory structure of COREM
 
