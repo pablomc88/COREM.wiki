@@ -15,7 +15,6 @@ We chose a simple Makefile project for code compilation. Object files are create
 
 * **Makefile**: defines the directives for code compilation and creating the executable
 * **src**: source code of COREM
-* **Build**: compiled objects files are saved to this folder
 * **CImg-1.6.0_rolling141127**: the CImg Library package (doesn't need to be compiled)
 * **input_sequences**: some example image sequences to be loaded by the retina script
 * **NEST_Module**: source code of the interface module implemented in NEST
