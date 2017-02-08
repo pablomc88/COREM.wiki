@@ -43,4 +43,5 @@ you can finally compile with:
 If compilation has been satisfactory we can start the module in a python script as follows:
 
 `import nest`
+
 `nest.Install("corem_module")`
