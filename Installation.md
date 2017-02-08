@@ -38,6 +38,7 @@ Enter this folder and start the configure process:
 you can finally compile with:
 
 `make`
+
 `make install`
 
 If compilation has been satisfactory we can start the module in a python script as follows:
