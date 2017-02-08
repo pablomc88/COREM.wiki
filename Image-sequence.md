@@ -1,5 +1,5 @@
 ```python
-retina.Input('sequence',{'path_to_seq'},{'InputFramePeriod','IFP','SkipNInitFrames','SF','RepeatLastFrame','RLF'})
+retina.Input('sequence','path_to_seq',{'InputFramePeriod','IFP','SkipNInitFrames','SF','RepeatLastFrame','RLF'})
 ```
 
 * Parameters: 
