@@ -15,7 +15,7 @@ import sys
 import os
 
 ### root path ###
-root = "/home/pablo/COREM/"
+root = "/home/pablo/Desktop/COREM_local/"
 
 ### folder for retina scripts ###
 os.system("mkdir "+root+"Retina_scripts/scripts")
@@ -104,8 +104,6 @@ def generateScript(individual,simParam,ID,root):
 
     "retina.PixelsPerDegree({'1'})\n"+
 
-    "retina.NRepetitions('1')\n"+
-
     "retina.DisplayDelay('0')\n"+
 
     "retina.DisplayZoom({'10.0'})\n"+
@@ -193,13 +191,13 @@ def retina_luminance(individual,ID,sel):
     cnt = True
 
     try:
-        tmp = numpy.float64(numpy.loadtxt(root+'results/output'))
+        tmp = numpy.float64(numpy.loadtxt(root+'results/_output_multimeter.txt'))
         cnt = False
     except IOError:
         cnt = True
 
     if(cnt==False):
-        # Amplitude: V - V_0
+        # V - V_0
         V_0 = tmp[499]
         for i in range(0,len(tmp)):
                 tmp[i] = tmp[i] - V_0
