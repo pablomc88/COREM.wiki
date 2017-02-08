@@ -4,7 +4,7 @@ retina.Input('sequence',{'path_to_seq'},{'InputFramePeriod','X'})
 
 * Parameters: 
  * `path_to_seq`: directory that contains the image sequence or a single video file (.inr file format).
- * `X`: Simulation parameter `NRepetitions` (time in ms every image is shown) sets the frame rate of the video sequence. For example, a frame rate of 10 frames/s is indicated by X = 100
+ * `X`: time in ms every image is shown. It sets the frame rate of the video sequence. For example, a frame rate of 10 frames/s is indicated by X = 100
 
 To create a inr file, go to folder `tools` and run Matlab function `avi2inr`:
 
