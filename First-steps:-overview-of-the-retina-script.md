@@ -20,7 +20,7 @@ retina.DisplayWindows('3') # Display windows per row
 
 The parameter `PixelsPerDegree` sets the distance between the visual input stimulus and the simulated retina. It affects spatial signal integration. The last three parameters control display settings: visualization delay, display zoom and spatial arrangement of windows.
 
-The next line of code defines the type of visual input. We use a sequence of 12 images that represents the onset (at 100 ms) and offset (at 1100 ms) of a white square over a black background. When an input sequence of images is used, `NRepetitions` is the number of times (in simulation steps) that every image in the sequence is projected to the retina. In our example, the sequence contains 12 images (see below) so that every image is shown for 100 ms. Don't forget to change the sequence path to the path in your system!
+The next line of code defines the type of visual input. We use a sequence of 12 images that represents the onset (at 100 ms) and offset (at 1100 ms) of a white square over a black background. When an input sequence of images is used, `InputFramePeriod` is the number of times (in simulation steps) that every image in the sequence is projected to the retina. In our example, the sequence contains 12 images (see below) so that every image is shown for 100 ms. Don't forget to change the sequence path to the path in your system!
 
 ```python
 ### Visual input ###
