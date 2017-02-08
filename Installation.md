@@ -25,10 +25,12 @@ COREM is executed from command line. The argument syntax is:
 
 `./corem [-v] [-p] <retina_script_filename>`
 
-This command starts simulation of the specified retina model. `<retina_script_filename>` is a user text file which defines the retina model and simulation parameters. We used a .py extension for a better visualization (most text editors automatically highlight python syntax) although it must be written in the COREM custom language.
+This command starts simulation of the specified retina model. `<retina_script_filename>` is a user text file which defines the retina model and simulation parameters. We used a .py extension for better visualization (most text editors automatically highlight python syntax) although it must be written in the COREM custom language.
 
 `-v`: enables verbose information mainly during simulation initialization.
+
 `-p`: shows a progress counter during simulation.
+
 `./corem -h`: provides information about argument syntax.
 
 # Interface module in NEST
