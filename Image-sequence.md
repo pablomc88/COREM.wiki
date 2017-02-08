@@ -4,13 +4,7 @@ retina.Input('sequence',{'path_to_seq'},{'InputFramePeriod','X'})
 
 * Parameters: 
  * `path_to_seq`: directory that contains the image sequence or a single video file (.inr file format).
- * `X`: Number of 
-
-In the case the former one, it reads in alphabetical order all images in directory `path_to_seq` (this path can be absolute or relative). Simulation parameter `NRepetitions` (time in ms every image is shown) sets the frame rate of the video sequence. For example, a frame rate of 10 frames/s is indicated by:
- 
-```python
-retina.NRepetitions('100')
-```
+ * `X`: Simulation parameter `NRepetitions` (time in ms every image is shown) sets the frame rate of the video sequence. For example, a frame rate of 10 frames/s is indicated by X = 100
 
 To create a inr file, go to folder `tools` and run Matlab function `avi2inr`:
 
