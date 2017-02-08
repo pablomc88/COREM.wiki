@@ -19,6 +19,18 @@ The simulator can be executed now using an example retina script in `Retina_scri
 
 `./corem Retina_scripts/contrast.py`
 
+# Command-line arguments
+
+COREM is executed from command line. The argument syntax is:
+
+`./corem [-v] [-p] <retina_script_filename>`
+
+This command starts simulation of the specified retina model. `<retina_script_filename>` is a user text file which defines the retina model and simulation parameters. We used a .py extension for a better visualization (most text editors automatically highlight python syntax) although it must be written in the COREM custom language.
+
+`-v`: enables verbose information mainly during simulation initialization.
+`-p`: shows a progress counter during simulation.
+`./corem -h`: provides information about argument syntax.
+
 # Interface module in NEST
 
 Notes: these installation instructions are based on the tutorial "Writing an extension module" from NEST. It is necessary to download, build and install NEST 2.11 or later. Install also CMake version 2.8.12 or later. 
