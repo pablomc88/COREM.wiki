@@ -25,7 +25,7 @@ Notes: these installation instructions are based on the tutorial "Writing an ext
 
 First we are going to define the environment variable NEST_INSTALL_DIR to contain the path to which you have installed NEST:
 
-`export NEST_INSTALL_DIR=/Users/plesser/NEST/ins`
+`export NEST_INSTALL_DIR=/Users/pablo/NEST/ins`
 
 To build the module, change the directory to the folder where COREM has been unzipped and then go to /COREM/NEST_Module. Create a build directory: 
 
