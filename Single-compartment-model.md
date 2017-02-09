@@ -54,8 +54,6 @@ retina.multimeter('temporal','bipolar','bipolar',{'x','0','y','0'},'Show','False
 
 # Conductance-based neuron model
 
-<center><img src="https://github.com/pablomc88/COREM.github.ugr/blob/master/img/SC_example_2.png" alt="Single-compartment" height="306" width="406"></center>
-
 Now the membrane dynamics are updated as follows:
 
 `
@@ -64,3 +62,6 @@ C_m*dV_m(t)/dt = sum{I_i(t)} + sum{g_j(t) (E_j - V_m(t))} + (E_L - V_m(t))/R_m
 
 `g_j(t)` are conductances of ionic channels and `E_j` their reversal potentials. Ionic channels are not modeled as Hodgkin–Huxley channels since our goal is to provide models as generic as possible. These channels can be configured in COREM through combination of linear filters and static non-linearities that approximate their time- and voltage-dependent gating processes.
 
+In this case, we must define the single-compartment module with 1 or more current ports and 2 or more conductance ports (at least one excitatory/inhibitory port and the leak port). If Rm = 0, the leak term is not computed and the neuron has only the time-dependent conductances `g_j(t)`. The reversal potentials are passed in a list where the last term represents the leak reversal potential.
+
+<center><img src="https://github.com/pablomc88/COREM.github.ugr/blob/master/img/SC_example_2.png" alt="Single-compartment" height="306" width="406"></center>
