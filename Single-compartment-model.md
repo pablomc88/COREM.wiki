@@ -64,7 +64,7 @@ C_m*dV_m(t)/dt = sum{I_i(t)} + sum{g_j(t) (E_j - V_m(t))} + (E_L - V_m(t))/R_m
 
 In this case, we must define the single-compartment module with 1 or more current ports and 2 or more conductance ports (at least one excitatory/inhibitory port and the leak port). If Rm = 0, the leak term is not computed and the neuron has only the time-dependent conductances `g_j(t)`. The reversal potentials are passed in a list where the last term represents the leak reversal potential.
 
-In the following example, we have constructed a single-compartment modules as above but with the new parameters: C_m = 0.25 nF and an inhibitory input (from horizontal cells) with reversal potential of -90 mV.
+In the following example, we have used the previous single-compartment module configuration but adding the new parameters: C_m = 0.25 nF and an inhibitory input (from horizontal cells) with reversal potential of -90 mV.
 
 ```python
 ### Simulation parameters ###
