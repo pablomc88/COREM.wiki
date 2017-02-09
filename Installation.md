@@ -11,7 +11,7 @@ It makes use of some external and standard libraries in C++:
 * PNG library (in Ubuntu, type _sudo apt-get install libpng-dev_)
 * OpenMP (to speed up processing of the space-variant Gaussian filter)
 
-The simplest startup is to compile COREM as a stand-alone application. In a terminal change the directory to the folder where COREM has been unzipped, go to /COREM (where makefile is located) and enter the following command:
+The simplest startup is to compile COREM as a stand-alone application. In a terminal change the directory to the folder where COREM has been unzipped, go to `/COREM` (where makefile is located) and enter the following command:
 
 `make`
 
@@ -41,7 +41,7 @@ First we are going to define the environment variable NEST_INSTALL_DIR to contai
 
 `export NEST_INSTALL_DIR=/Users/pablo/NEST/ins`
 
-To build the module, change the directory to the folder where COREM has been unzipped and then go to /COREM/NEST_Module. Create a build directory: 
+To build the module, change the directory to the folder where COREM has been unzipped and then go to `/COREM/NEST_Module`. Create a build directory: 
 
 `mkdir build`
 
@@ -60,3 +60,7 @@ If compilation has been satisfactory we can start the module in a python script 
 `import nest`
 
 `nest.Install("corem_module")`
+
+An example python script is found in `NEST_scripts`. It can be executed from the folder `/COREM` (where makefile is located):
+
+`python NEST_scripts/example_1.py`
