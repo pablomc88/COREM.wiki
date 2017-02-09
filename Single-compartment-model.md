@@ -26,7 +26,7 @@ where `E_L` is the leak reversal potential and `I_i(t)` represent external curre
 retina.Create('SingleCompartment','bipolar',{'number_current_ports','1.0','number_conductance_ports','0.0','Rm','100.0','tau','10.0','E','-70.0'})
 ```
 
-<center><img src="https://github.com/pablomc88/COREM.github.ugr/blob/master/img/SC_example_1.png" alt="Single-compartment" height="319" width="577"></center>
+<center><img src="https://github.com/pablomc88/COREM.github.ugr/blob/master/img/SC_example_1.png" alt="Single-compartment" height="306" width="406"></center>
 
 # Conductance-based neuron model
 
