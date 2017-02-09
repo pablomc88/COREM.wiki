@@ -14,7 +14,7 @@ There are two possible configuration of the single-compartment model: as a passi
 
 # Passive membrane potential
 
-In this configuration, membrane dynamics are updated according to a passive neuron in which the membrane conductance is modeled as a single passive leakage term:
+In this configuration, the membrane conductance is modeled as a single passive leakage term:
 
 `
 tau_m dV_m(t)/dt = E_L - V_m(t) + R_m sum{I_i(t)}
