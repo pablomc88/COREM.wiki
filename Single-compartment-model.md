@@ -57,6 +57,7 @@ retina.multimeter('temporal','bipolar','bipolar',{'x','0','y','0'},'Show','False
 <center><img src="https://github.com/pablomc88/COREM.github.ugr/blob/master/img/SC_example_2.png" alt="Single-compartment" height="306" width="406"></center>
 
 Now the membrane dynamics are updated as follows:
+
 `
 C_m*dV_m(t)/dt = sum{I_i(t)} + sum{g_j(t) (E_j - V_m(t))} + (E_L - V_m(t))/R_m
 `
