@@ -20,17 +20,39 @@ In this configuration, membrane dynamics are updated according to a passive neur
 tau_m dV_m(t)/dt = E_L - V_m(t) + R_m sum{I_i(t)}
 `
 
-where `E_L` is the leak reversal potential and `I_i(t)` represent external currents (e.g., electrode currents or linear synaptic inputs). In this case, we must define the single-compartment module with 1 or more current ports and 0 conductance ports. 
+where `E_L` is the leak reversal potential and `I_i(t)` represent external currents (e.g., electrode currents or linear synaptic inputs). In this case, we must define the single-compartment module with 1 or more current ports and 0 conductance ports. In the following example, we have created a single-compartment module that takes typical values, R_m = 100 M Ohm, tau_m = 10 ms and E_L = -70 mV, and that receives a 200-ms current pulse of amplitude 0.1 pA.
 
 ```python
+### Simulation parameters ###
+retina.TempStep('1') # simulation step (in ms)
+retina.SimTime('1000') # simulation time (in ms)
+retina.NumTrials('1') # number of trials
+retina.PixelsPerDegree({'1'}) # pixels per degree of visual angle
+retina.DisplayDelay('0') # display delay
+retina.DisplayZoom({'10.0'}) # display zoom
+retina.DisplayWindows('3') # Displays per row
+
+### Visual input ###
+retina.Input('impulse',{'start','300.0','stop','500.0','amplitude','0.1','offset','0.0','sizeX','1','sizeY','1'})
+
+### Creation of the single-compartment model ###
 retina.Create('SingleCompartment','bipolar',{'number_current_ports','1.0','number_conductance_ports','0.0','Rm','100.0','tau','10.0','E','-70.0'})
+
+### Connections ###
+retina.Connect('L_cones','bipolar','Current')
+
+### Displays and data analysis  ###
+retina.Show('Input','False','margin','0')
+
+# Temporal multimeters
+retina.multimeter('temporal','bipolar','bipolar',{'x','0','y','0'},'Show','False')
 ```
 
 <center><img src="https://github.com/pablomc88/COREM.github.ugr/blob/master/img/SC_example_1.png" alt="Single-compartment" height="306" width="406"></center>
 
 # Conductance-based neuron model
 
-<center><img src="https://github.com/pablomc88/COREM.github.ugr/blob/master/img/SC_example_2.png" alt="Single-compartment" height="319" width="577"></center>
+<center><img src="https://github.com/pablomc88/COREM.github.ugr/blob/master/img/SC_example_2.png" alt="Single-compartment" height="306" width="406"></center>
 
 Generic single-compartment model of the membrane potential (updated by Euler's method):
 
