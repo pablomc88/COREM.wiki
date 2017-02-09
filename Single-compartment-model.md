@@ -20,7 +20,9 @@ In this configuration, the membrane conductance is modeled as a single passive l
 tau_m dV_m(t)/dt = E_L - V_m(t) + R_m sum{I_i(t)}
 `
 
-where `E_L` is the leak reversal potential and `I_i(t)` represent external currents (e.g., electrode currents or linear synaptic inputs). In this case, we must define the single-compartment module with 1 or more current ports and 0 conductance ports. In the following example, we have created a single-compartment module that takes typical values, R_m = 100 M Ohm, tau_m = 10 ms and E_L = -70 mV, and that receives a 200-ms current pulse of amplitude 0.1 pA.
+where `E_L` is the leak reversal potential and `I_i(t)` represent external currents (e.g., electrode currents or linear synaptic inputs). In this case, we must define the single-compartment module with 1 or more current ports and 0 conductance ports. 
+
+In the following example, we have created a single-compartment module that takes typical values, R_m = 100 M Ohm, tau_m = 10 ms and E_L = -70 mV, and that receives a 200-ms current pulse of amplitude 0.1 pA.
 
 ```python
 ### Simulation parameters ###
