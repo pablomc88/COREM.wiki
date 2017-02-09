@@ -64,4 +64,40 @@ C_m*dV_m(t)/dt = sum{I_i(t)} + sum{g_j(t) (E_j - V_m(t))} + (E_L - V_m(t))/R_m
 
 In this case, we must define the single-compartment module with 1 or more current ports and 2 or more conductance ports (at least one excitatory/inhibitory port and the leak port). If Rm = 0, the leak term is not computed and the neuron has only the time-dependent conductances `g_j(t)`. The reversal potentials are passed in a list where the last term represents the leak reversal potential.
 
+In the following example, we have constructed a single-compartment modules as above but with the new parameters: C_m = 0.25 nF and an inhibitory input (from horizontal cells) with reversal potential of -90 mV.
+
+```python
+### Simulation parameters ###
+retina.TempStep('1') # simulation step (in ms)
+retina.SimTime('1000') # simulation time (in ms)
+retina.NumTrials('1') # number of trials
+retina.PixelsPerDegree({'1'}) # pixels per degree of visual angle
+retina.DisplayDelay('0') # display delay
+retina.DisplayZoom({'10.0'}) # display zoom
+retina.DisplayWindows('3') # Displays per row
+
+### Visual input ###
+retina.Input('impulse',{'start','400.0','stop','600.0','amplitude','0.1','offset','0.0','sizeX','1','sizeY','1'})
+
+### Creation of retinal modules ###
+retina.Create('SingleCompartment','bipolar',{'number_current_ports','1.0','number_conductance_ports','2.0','Rm','100.0','Cm','0.25','E',{'-90.0','-70.0'}})
+retina.Create('LinearFilter','horizontal',{'type','Gamma','tau','20.0','n','0.0'})
+
+# Nonlinearities
+retina.Create('StaticNonLinearity','SNL_horizontal',{'slope','0.03','offset','0.0','exponent','1.0'})
+
+### Connections ###
+retina.Connect('L_cones','horizontal','Current')
+retina.Connect('horizontal','SNL_horizontal','Current')
+
+retina.Connect('L_cones','bipolar','Current')
+retina.Connect('SNL_horizontal','bipolar','Conductance')
+
+### Displays and data analysis  ###
+retina.Show('Input','False','margin','0')
+
+# Temporal multimeters
+retina.multimeter('temporal','bipolar','bipolar',{'x','0','y','0'},'Show','False')
+```
+
 <center><img src="https://github.com/pablomc88/COREM.github.ugr/blob/master/img/SC_example_2.png" alt="Single-compartment" height="306" width="406"></center>
