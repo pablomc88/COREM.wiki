@@ -22,6 +22,10 @@ tau_m dV_m(t)/dt = E_L - V_m(t) + R_m sum{I_i(t)}
 
 where `E_L` is the leak reversal potential and `I_i(t)` represent external currents (e.g., electrode currents or linear synaptic inputs). In this case, we must define the single-compartment module with 1 or more current ports and 0 conductance ports. 
 
+```python
+retina.Create('SingleCompartment','bipolar',{'number_current_ports','1.0','number_conductance_ports','0.0','Rm','100.0','tau','10.0','E','-70.0'})
+```
+
 # Conductance-based neuron model
 
 Generic single-compartment model of the membrane potential (updated by Euler's method):
