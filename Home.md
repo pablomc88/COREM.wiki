@@ -20,5 +20,3 @@ We chose a simple Makefile project for code compilation. Object files are create
 * **NEST_Module**: source code of the interface module implemented in NEST
 * **NEST_scripts**: python scripts to test the interface module 
 * **Retina_scripts**: scripts that define the retina models
- 
-<meta name="msvalidate.01" content="A32B99BD241296D596A00ED6EE409F8E" />
