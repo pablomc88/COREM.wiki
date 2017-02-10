@@ -8,7 +8,7 @@ retina.Create('ShortTermPlasticity','module_ID','slope','pslope','offset','poffs
  * `pexponent`: exponential parameter (same as in the static non-linearity)
  * `pkf,pkd,ptau`: parameters of the STP (see explanation below)
 
-In the design of this module we have assumed that the input is normalized to have zero mean (e.g., the input is the amplitude of bipolar cell's membrane potential). This module is intended to be used in the bipolar-ganglion synapse. The offset `S(t)` is continuously augmented an amount proportional to the variance of the input:
+In the design of this module we have assumed that the input is normalized to have zero mean (e.g., the input is the amplitude of bipolar cell's membrane potential). This module is intended to be used in the bipolar-ganglion synapse. The offset `S(t)` is continuously augmented according to the following expression:
 
 `
 S(t) = S(t) + k_{f}*(k_{s}(t)*abs(input(t)) - S(t))
