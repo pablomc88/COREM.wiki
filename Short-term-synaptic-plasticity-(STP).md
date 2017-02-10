@@ -8,7 +8,7 @@ retina.Create('ShortTermPlasticity','module_ID','slope','pslope','offset','poffs
  * `pexponent`: exponential parameter (same as in the static non-linearity)
  * `pkf,pkd,ptau`: parameters of the STP (see explanation below)
 
-Short-term plasticity synapse. Assuming the input function is normalized to have zero mean, the offset `S(t)` is continuously augmented an amount proportional to the variance of the input:
+In the design of this module we have assumed that the input is normalized to have zero mean (e.g., the input is the amplitude of bipolar cell's membrane potential). This module is intended to be used in the bipolar-ganglion synapse. The offset `S(t)` is continuously augmented an amount proportional to the variance of the input:
 
 `
 S(t) = S(t) + k_{f}*(k_{s}(t)*abs(input(t)) - S(t))
@@ -30,8 +30,7 @@ k_{infty}(t) = k_d/(abs(input(t)))
 
 `k_d` is the plasticity factor.
 
-* Example:
+When adjusting these 2 parameters, `k_{f}` and `k_d`, take into account the following considerations:
 
-```python
-retina.Create('ShortTermPlasticity','SNL_ganglion',{'slope','1.0','offset','-87.0','exponent','1.0','kf','0.1','kd','2.14','VInf','9.0','tau','12000'})
-```
+* `k_{f}` must be between 0 and 1. The larger this value is, the larger the neuron response is to a high-contrast pattern.
+* `k_d` must be between 0 and the maximum value of the input. We found that a value of about 10% of the maximum input works quite well in most scenarios.
