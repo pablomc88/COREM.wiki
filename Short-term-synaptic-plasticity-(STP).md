@@ -34,3 +34,7 @@ When adjusting these 2 parameters, `k_{f}` and `k_d`, take into account the foll
 
 * `k_{f}` must be between 0 and 1. The larger this value is, the larger the neuron response is to a high-contrast pattern.
 * `k_d` must be between 0 and the maximum value of the input. We found that a value of about 10% of the maximum input works quite well in most scenarios.
+
+<center><img src="https://github.com/pablomc88/COREM.github.ugr/blob/master/img/STP_1.png" alt="Single-compartment" height="306" width="406"></center>
+
+<center><img src="https://github.com/pablomc88/COREM.github.ugr/blob/master/img/STP_2.png" alt="Single-compartment" height="306" width="406"></center>
