@@ -3,7 +3,7 @@
 * [First steps: overview of the retina script](https://github.com/pablomc88/COREM/wiki/First-steps:-overview-of-the-retina-script)
 * [Matlab functions](https://github.com/pablomc88/COREM/wiki/Matlab-functions)
 * [Input visual stimuli](https://github.com/pablomc88/COREM/wiki/Input-visual-stimuli)
-* * [Image sequence](https://github.com/pablomc88/COREM/wiki/Image-sequence) 
+  * [Image sequence](https://github.com/pablomc88/COREM/wiki/Image-sequence) 
  * [Video streaming](https://github.com/pablomc88/COREM/wiki/Video-streaming)
  * [Sinusoidal drifting grating](https://github.com/pablomc88/COREM/wiki/Sinusoidal-drifting-grating)
  * [Jittered grating](https://github.com/pablomc88/COREM/wiki/Jittered-grating)
