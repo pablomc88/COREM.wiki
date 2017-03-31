@@ -11,7 +11,7 @@ import sys
 import os
 
 ### root path ###
-root = "/home/pablo/Desktop/COREM_v2/COREM/"
+root = "/home/pablo/Desktop/COREM/COREM/"
 tstart = 400
 
 # run simulation
