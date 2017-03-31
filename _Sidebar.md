@@ -24,4 +24,4 @@
   * [Fast and slow temporal contrast adaptation](https://github.com/pablomc88/COREM/wiki/Fast-and-slow-temporal-contrast-adaptation)
 * [Retina models of other authors](https://github.com/pablomc88/COREM/wiki/Retina-models-of-other-authors)
   * [Cat X pathway](https://github.com/pablomc88/COREM/wiki/Cat-X-pathway)
-  * [Primate cones](https://github.com/pablomc88/COREM/wiki/Cat-X-pathway)
+  * [Primate cones](https://github.com/pablomc88/COREM/wiki/Model-of-primate-cones-and-horizontal-cells)
