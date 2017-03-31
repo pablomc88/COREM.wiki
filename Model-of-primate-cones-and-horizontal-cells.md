@@ -1,4 +1,4 @@
-Model of primate cones and horizontal cells adapted from the model by van Hateren [1]. This example (_script vanHateren_cones.py_) shows the response of the model to a a 100-ms step of contrast 2 at a background illuminance of 100 td (see Fig. 6 in [1]).
+Model of primate cones and horizontal cells adapted from the model by van Hateren [1]. This example (**script vanHateren_cones.py** in **Retina_scripts**) shows the response of the model to a a 100-ms step of contrast 2 at a background illuminance of 100 td (see Fig. 6 in [1]).
 
 [1] **van Hateren, Hans. "A cellular and molecular model of response kinetics and adaptation in primate cones and horizontal cells." Journal of vision 5.4  (2005): 5-5.**
 
