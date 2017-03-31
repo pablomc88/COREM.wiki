@@ -4,6 +4,7 @@ Model of primate cones and horizontal cells adapted from the model by van Hatere
 
 I recommend to use the following Python script to execute it:
 
+```python
 import matplotlib.pyplot as plt
 import numpy
 import sys
@@ -33,3 +34,4 @@ plt.plot(tmp)
 plt.xlabel('Time (ms)')
 plt.ylabel('Vm (mV)')
 plt.show()
+```
