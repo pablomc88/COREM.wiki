@@ -22,7 +22,7 @@ os.system(call)
 cnt = True
 
 try:
-	tmp = numpy.float64(numpy.loadtxt(root+'results/_output_multimeter.txt'))
+	tmp = numpy.float64(numpy.loadtxt(root+'results/Vis'))
 	cnt = False
 except IOError:
 	cnt = True
