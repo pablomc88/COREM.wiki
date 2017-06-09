@@ -23,5 +23,6 @@
   * [Adaptation to the mean light intensity](https://github.com/pablomc88/COREM/wiki/Adaptation-to-the-mean-light-intensity)
   * [Fast and slow temporal contrast adaptation](https://github.com/pablomc88/COREM/wiki/Fast-and-slow-temporal-contrast-adaptation)
 * [Other retina models](https://github.com/pablomc88/COREM/wiki/Retina-models-of-other-authors)
+  * [Primate parvocellular](https://github.com/pablomc88/COREM/wiki/Primate-parvocellular-pathway)
   * [Cat X pathway](https://github.com/pablomc88/COREM/wiki/Cat-X-pathway)
   * [Primate cones](https://github.com/pablomc88/COREM/wiki/Model-of-primate-cones-and-horizontal-cells)
