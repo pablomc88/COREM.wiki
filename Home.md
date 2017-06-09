@@ -18,5 +18,6 @@ We chose a simple Makefile project for code compilation. Object files are create
 * **CImg-1.6.0_rolling141127**: the CImg Library package (doesn't need to be compiled)
 * **input_sequences**: some example image sequences to be loaded by the retina script
 * **NEST_Module**: source code of the interface module implemented in NEST
-* **NEST_scripts**: python scripts to test the interface module 
+* **NEST_scripts**: Python scripts that simulate the NEST interface module 
+* **NEST_scripts**: Python scripts that run COREM from the Python interpreter 
 * **Retina_scripts**: scripts that define the retina models
