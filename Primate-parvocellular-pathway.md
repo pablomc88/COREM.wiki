@@ -4,7 +4,7 @@ Model of the primate Parvocellular pathway implemented with conductance-based ne
 
 **[1] Martinez-Cañada, P., Morillas, C., Pelayo, F. (2017) A Conductance-Based Neuronal Network Model for Color Coding in the Primate Foveal Retina. In IWINAC 2017.**
 
-The code can be executed from the Python interpreter using the script _example_run_primate_model.py_ in folder _Python_scripts_.
+Run the Python script _example_run_primate_model.py_ in folder _Python_scripts_ from the same level as COREM was compiled:
 
 ```python
 python Python_scripts/example_run_primate_model.py
