@@ -3,9 +3,9 @@ retina.multimeter('Linear-Nonlinear','title','module_ID',{'x','px','y','py','seg
 ```
 
 * Parameters:
- * `px,py`: pixel coordinates to show records (temporal and LN analysis)
- * `psegment`: segment length to average values of the input sequence (LN analysis)
- * `pinterval`: averaging period (LN analysis)
+ * `px,py`: pixel coordinates to show records
+ * `psegment`: segment length to average values of the input sequence
+ * `pinterval`: averaging period
  * `pstart,pstop`: delimit the time interval to calculate the LN analysis  
  * `pShow`: show multimeter display (True or False)
 
