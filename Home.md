@@ -19,5 +19,5 @@ We chose a simple Makefile project for code compilation. Object files are create
 * **input_sequences**: some example image sequences to be loaded by the retina script
 * **NEST_Module**: source code of the interface module implemented in NEST
 * **NEST_scripts**: Python scripts that simulate the NEST interface module 
-* **NEST_scripts**: Python scripts that run COREM from the Python interpreter 
+* **Python_scripts**: Python scripts that run COREM from the Python interpreter 
 * **Retina_scripts**: scripts that define the retina models
