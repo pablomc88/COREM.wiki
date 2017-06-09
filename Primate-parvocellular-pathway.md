@@ -1,4 +1,6 @@
-Model of the primate Parvocellular pathway implemented with conductance-based neurons. Adapted from the model proposed in [1] (see also https://github.com/pablomc88/Primate_Visual_System).                                                                                                                       
+Model of the primate Parvocellular pathway implemented with conductance-based neurons. Adapted from the model proposed in [1]. 
+
+(see also https://github.com/pablomc88/Primate_Visual_System)                                                                                                                      
 
 **[1] Martinez-Cañada, P., Morillas, C., Pelayo, F. (2017) A Conductance-Based Neuronal Network Model for Color Coding in the Primate Foveal Retina. In IWINAC 2017.**
 
