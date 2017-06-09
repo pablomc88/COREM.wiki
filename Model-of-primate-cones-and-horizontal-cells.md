@@ -2,7 +2,7 @@ Model of primate cones and horizontal cells adapted from the model by van Hatere
 
 [1] **van Hateren, Hans. "A cellular and molecular model of response kinetics and adaptation in primate cones and horizontal cells." Journal of vision 5.4  (2005): 5-5.**
 
-I recommend using the following Python script to execute it:
+I recommend using the following Python script for its simulation:
 
 ```python
 import matplotlib.pyplot as plt
