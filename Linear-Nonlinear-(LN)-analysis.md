@@ -1,5 +1,5 @@
 ```python
-retina.multimeter('Linear-Nonlinear','title','module_ID',{'x','px','y','py','segment','psegment','interval','pinterval','start','pstart','stop','pstop','Show','pShow'}
+retina.multimeter('Linear-Nonlinear','title','module_ID',{'x','px','y','py','segment','psegment','interval','pinterval','start','pstart','stop','pstop','rangePlot','prangePlot','Show','pShow'}
 ```
 
 * Parameters:
@@ -8,11 +8,12 @@ retina.multimeter('Linear-Nonlinear','title','module_ID',{'x','px','y','py','seg
  * `pinterval`: averaging period
  * `pstart,pstop`: delimit the time interval to calculate the LN analysis  
  * `pShow`: show multimeter display (True or False)
+ * `prangePlot`: Time range to plot the F filter
 
 * Example:
 
 ```python
-retina.Create('ShortTermPlasticity','SNL_ganglion','slope','1.0','offset','-87.0','exponent','1.0','kf','0.1','kd','2.14','VInf','9.0','tau','12000'})
+retina.multimeter('Linear-Nonlinear','Ganglion cell','SNL_ganglion_static',{'x','0','y','0','segment','1000.0','interval','10.0','start','21000','stop','30000.0','rangePlot','330','Show','True'}
 ```
 
 <center><img src="https://github.com/pablomc88/COREM.github.ugr/blob/master/img/LN_example.png" alt="Gaussian filtering" height="200" width="500"></center>
